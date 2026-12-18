@@ -95,7 +95,7 @@ I'm a Computer Science Engineering graduate (2026), passionate about transformin
 - Identified an average rating of 3.72 for restaurants offering online ordering versus 3.66 for those without.
 - Analyzed pricing, restaurant categories, customer reviews and voting patterns.
 
-🔗 **GitHub:** [Add your Zomato repository URL here]
+🔗 **GitHub:** [https://github.com/snehajalihal/Cognifyz_Data_Analysis.git]
 
 ### 2. RetailPulse – Sales & Profitability Analysis
 **Technologies:** MySQL, Excel, Power BI, DAX, Power Query
@@ -106,7 +106,7 @@ I'm a Computer Science Engineering graduate (2026), passionate about transformin
 - Identified a negative aggregate profit at the 30% discount level.
 - Developed interactive Power BI dashboards to communicate business insights.
 
-🔗 **GitHub:** [Add your RetailPulse repository URL here]
+🔗 **GitHub:** [https://github.com/snehajalihal/RetailPulse-Analytics.git]
 
 ### 3. FarmFinance – Farm Financial Management System
 **Technologies:** React.js, Node.js, Express.js, MySQL, Python, Pandas, NumPy, Matplotlib, SQLAlchemy
@@ -116,7 +116,7 @@ I'm a Computer Science Engineering graduate (2026), passionate about transformin
 - Calculated financial KPIs and analyzed crop-wise profitability.
 - Created monthly visualizations comparing income, expenses and net profit.
 
-🔗 **GitHub:** [Add your FarmFinance repository URL here]
+🔗 **GitHub:** [https://github.com/snehajalihal/FarmFinance]
 
 ### 4. Event Management System
 **Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript
@@ -125,7 +125,7 @@ I'm a Computer Science Engineering graduate (2026), passionate about transformin
 - Developed an admin dashboard with role-based access.
 - Integrated SQLite for managing event details and user information.
 
-🔗 **GitHub:** [Add your Event Management repository URL here]
+🔗 **GitHub:** [https://github.com/snehajalihal/EventManagementSystem]
 
 ---
 
